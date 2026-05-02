@@ -1,0 +1,10 @@
+ 2026-05-03 01:53:05,307 INFO  - ************** Execution Started : FrameTest **************
+ 2026-05-03 01:53:11,991 ERROR - AsyncMethodBuilderCore:Start ==> : Microsoft.Playwright.PlaywrightException : Executable doesn't exist at C:\Users\Alexandru ROSCA\AppData\Local\ms-playwright\chromium-1084\chrome-win\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     pwsh bin/Debug/netX/playwright.ps1 install             ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝

@@ -1,0 +1,41 @@
+# This workflow will build a .NET project
+# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-net
+
+name: .NET
+
+on:
+  workflow_dispatch:
+    inputs:
+      browser:
+        description: 'Choose browser: chrome, edge, firefox'
+        required: true
+        default: 'chrome'
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: 5.0.x
+        
+    - name: Install Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '14'
+
+    - name: Build the project
+      run: dotnet build
+
+    - name: Install Playwright with browsers
+      run: |
+        dotnet tool install --global Microsoft.Playwright.CLI
+        export PATH="$PATH:/home/runner/.dotnet/tools"
+        playwright install
+
+    - name: Run tests
+      run: dotnet test --configuration Release
