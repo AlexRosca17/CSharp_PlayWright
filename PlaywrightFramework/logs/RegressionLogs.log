@@ -1,10 +1,9 @@
- 2026-05-03 01:53:05,307 INFO  - ************** Execution Started : FrameTest **************
- 2026-05-03 01:53:11,991 ERROR - AsyncMethodBuilderCore:Start ==> : Microsoft.Playwright.PlaywrightException : Executable doesn't exist at C:\Users\Alexandru ROSCA\AppData\Local\ms-playwright\chromium-1084\chrome-win\chrome.exe
-╔════════════════════════════════════════════════════════════╗
-║ Looks like Playwright was just installed or updated.       ║
-║ Please run the following command to download new browsers: ║
-║                                                            ║
-║     pwsh bin/Debug/netX/playwright.ps1 install             ║
-║                                                            ║
-║ <3 Playwright Team                                         ║
-╚════════════════════════════════════════════════════════════╝
+ 2026-05-21 16:42:23,284 INFO  - ************** Execution Started : FrameTest **************
+ 2026-05-21 16:42:29,684 INFO  - AsyncMethodBuilderCore:Start ==> : The browser is opened with success
+ 2026-05-21 16:42:30,733 INFO  - AsyncMethodBuilderCore:Start ==> : The user clicks on Alerts, Frame & Windows element
+ 2026-05-21 16:42:31,103 INFO  - AsyncMethodBuilderCore:Start ==> : The user clicks on Frames element
+ 2026-05-21 16:42:31,112 INFO  - AsyncMethodBuilderCore:Start ==> : The user moves the focus on FIRSTIFRAME_LOCATOR frame
+ 2026-05-21 16:42:31,158 INFO  - AsyncMethodBuilderCore:Start ==> : The user moves the focus on parent frame
+ 2026-05-21 16:42:31,158 INFO  - AsyncMethodBuilderCore:Start ==> : The user moves the focus on SECONDIFRAME_LOCATOR frame
+ 2026-05-21 16:42:31,388 INFO  - AsyncMethodBuilderCore:Start ==> : The browser is closed with success
+ 2026-05-21 16:42:31,389 INFO  - ************** Execution End : FrameTest **************

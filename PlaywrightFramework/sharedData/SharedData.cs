@@ -18,7 +18,7 @@ namespace PlaywrightFramework.sharedData
 
             var browser = await playwright.Chromium.LaunchAsync(new BrowserTypeLaunchOptions
             {
-                Headless = true // Set headless to false
+                Headless = false // Set headless to false
             });
 
             var context = await browser.NewContextAsync();
